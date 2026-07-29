@@ -30,7 +30,7 @@ WordPress Developer • Frontend Developer • React & Laravel Learner • SEO E
 
 ## 🌐 Portfolio
 
-🔗 https://itszahid.vercel.app
+🔗 https://mzahid.is-a.dev
 
 ---
 
@@ -39,7 +39,7 @@ WordPress Developer • Frontend Developer • React & Laravel Learner • SEO E
 📧 **Email**
 
 ```text
-mzihml7@gmail.com
+mzahidiqbal129@gmail.com
 ```
 
 ---
@@ -186,11 +186,7 @@ mzihml7@gmail.com
 
 ---
 
-## ☕ Support Me
 
-<a href="https://www.buymeacoffee.com/mzihml7">
-<img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="180"/>
-</a>
 
 ---
 
